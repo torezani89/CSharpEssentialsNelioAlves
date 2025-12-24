@@ -1,0 +1,24 @@
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# ASP.NET Core
+appsettings.Development.json
+
+# Logs
+Logs/
+
+# Database
+*.mdf
+*.ldf
+
+# Outros
+*.db
+*.db-shm
+*.db-wal
